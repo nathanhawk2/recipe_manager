@@ -1,0 +1,9 @@
+RecipeCode,RecipeName,Active,Ingredient,Unit,Qty
+R001,Chicken Alfredo,1,Chicken,lb,10
+R001,Chicken Alfredo,1,Pasta,lb,5
+R001,Chicken Alfredo,1,Parmesan,lb,2
+R002,Grilled Veggie Wrap,1,Zucchini,lb,3
+R002,Grilled Veggie Wrap,1,Eggplant,lb,2
+R002,Grilled Veggie Wrap,1,Tortilla,each,10
+R003,Tomato Soup,0,Tomato,lb,8
+R003,Tomato Soup,0,Cream,qt,2

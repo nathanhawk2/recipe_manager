@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head><title>Edit Ingredient</title></head>
+<body>
+  <h1>Edit Ingredient</h1>
+  <form method="post">
+    <input type="text" name="name" value="{{ ingredient['name'] }}" required>
+    <input type="number" step="any" name="quantity" value="{{ ingredient['quantity'] }}" required>
+    <input type="text" name="unit" value="{{ ingredient['unit'] }}" required>
+    <button type="submit">Save</button>
+  </form>
+</body>
+</html>

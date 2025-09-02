@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head><title>Ingredient Totals</title></head>
+<body>
+  <h1>Ingredient Totals</h1>
+  <ul>
+    {% for item in totals %}
+      <li>{{ item['name'] }}: {{ item['total_qty'] }} {{ item['unit'] }}</li>
+    {% endfor %}
+  </ul>
+  <a href="{{ url_for('index') }}">Back</a>
+</body>
+</html>
